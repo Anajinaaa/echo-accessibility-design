@@ -40,11 +40,9 @@ Direction: The app provides a precise audio cue: "Chair detected, 3 feet ahead, 
 ✨ Design Artifacts & Proof
 All design artifacts and architectural blueprints were managed by me and provided to the team as the development specification.
 
-[Link to Figma Wireframes/Mockups]
+FIGMA: https://www.figma.com/make/BVQs4BE6Vlzxzr8dgCXJnL/Haptic-Guardian-UI-UX?node-id=0-1&t=xpZ8u4GbQXkkDePT-1
 
-[Link to System Data Flow Diagram (The Architecture)]
-
-[Link to Live Demo Video (If available)]
+YT Video: https://www.youtube.com/watch?v=guNTKLo7MRc
 
 Conclusion
 
